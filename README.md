@@ -39,3 +39,10 @@ This repository describes the types of CapCut editing work I do and how I approa
 ## Contact
 
 Interested in CapCut editing for your Reels, TikTok, or Shorts? Connect with Muhammad Arsalan on GitHub: [@muhammadarsalan73](https://github.com/muhammadarsalan73)
+
+
+## Portfolio Videos
+
+Example of my CapCut editing work:
+
+- [Watch portfolio video 1](videos/039531366d3430ba92fcd985b7963ab0e3f43bb51904aa4b6324086acb08295f.mp4)
