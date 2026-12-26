@@ -56,3 +56,5 @@ Example of my CapCut editing work:
 - [Watch portfolio video 9](videos/1f60b6f35d574ae54405c40a167bf4c39f7123153e4df30a1857446997eb2c64.mp4)
 - [Watch portfolio video 10](videos/video-large-compressed.mp4)
 - [Watch portfolio video 11](videos/719a83cf55ecb51276713abbf1d27461115649f5abe48ef867c98564de220801.mp4)
+- [Watch portfolio video 12](videos/f233f002c486b1a54abcf3de9ace7c28de7d7d1898396551a922aa798695470f.mp4)
+- [Watch portfolio video 13](videos/16fa0ff77f8143f3cd76f98231528424ad76c9c928b1c6368f1b4bc6f2b9d0ab.mp4)
